@@ -1,0 +1,10 @@
+ultralytics>=8.0.0
+torch>=2.0.0
+opencv-python>=4.8.0
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+streamlit>=1.35.0
+# optional: lets the app convert AV1/HEVC videos to H.264 if ffmpeg is not installed
+imageio-ffmpeg>=0.4.9
